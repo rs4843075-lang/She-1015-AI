@@ -1,0 +1,6 @@
+{
+  "appId": "com.protick.she1015ai",
+  "appName": "She-1015 AI",
+  "webDir": "public",
+  "server": { "androidScheme": "https" }
+}

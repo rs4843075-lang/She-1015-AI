@@ -1,0 +1,23 @@
+{
+  "name": "she-1015-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "She-1015 AI companion with ElevenLabs neural voice and secure backend",
+  "scripts": {
+    "start": "node server/index.js",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "helmet": "^8.1.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
