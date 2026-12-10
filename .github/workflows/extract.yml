@@ -1,4 +1,5 @@
-name: Extract She-1015_AI_ElevenLabs_Integrated-1.zip
+
+name: Extract She-1015 AI Project
 
 on:
   workflow_dispatch:
@@ -15,7 +16,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          unzip -o She-1015_AI_ElevenLabs_Integrated-1.zip -d ..
+          unzip -o She-1015_AI_ElevenLabs_Integrated-1.zip -d .
           rm She-1015_AI_ElevenLabs_Integrated-1.zip
 
       - name: Save extracted files
